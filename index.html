@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Fruitopia</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+        <h1 class="logo">Fruitopia</h1>
+        <div class="menu-icon" id="menuIcon">
+        <i class="fas fa-bars"></i>
+    </div>
+      <nav>
+        <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact us">Contact Us</a></li>
+        </ul>
+        </nav>
+      <div class="nav-buttons">
+      <button onclick="openAuthModal()">Login / Sign Up</button>
+      <button class="cart-icon" onclick="openCart()">🛒 Cart</button>
+    </div>
+    </div>
+    </header>
+
+   <!--Hero Section-->
+      <section class="hero" id="home">
+        <div class="hero-text">
+        <h2>Fresh Fruits, Fresh Happiness</h2>
+        <p>Delivering the juiciest and most colorful fruits right to your doorstep!</p>
+        <a href="#gallery" class="btn">Shop Now</a>
+        </div>
+        <img src="peech.jpeg" alt="Fresh Fruits" class="hero-img">
+      </section>
+
+
+  <!-- About Section -->
+      <section class="about" id="about">
+       <div class="container">
+       <h2 class="section-title">About Fruitopia</h2>
+       <div class="about-content">
+       
+       <div class="about-box">
+       <div class="about-text">
+       <p>Fruitopia is dedicated to bringing you the freshest and most delicious fruits. 
+        Our mission is to provide healthy, natural, and colorful fruits that brighten your 
+        day and boost your health. Join us in enojying delights.</a></p>
+       <a href="#shop" class="btn-about">Shop Now</a>
+       </div>
+       <img src="mango delight.jpg" alt="Fruits Basket">
+       </div>
+
+       <div class="about-box">
+       <div class="about-text">
+       <p>We focus on delivering vibrant and juicy fruits straight from the farm.
+        Our goal is to offer nutritious, fresh, and flavorful fruits that energize
+        your day and bring a smile to your face. Experience the taste of nature’s finest!</p>
+        <a href="#shop" class="btn-about">Shop Now</a>
+        </div>
+        <img src="cake delight.jpg" alt="Farm Fresh">
+        </div>
+
+      <!-- Box 3 -->
+       <div class="about-box">
+       <div class="about-text">
+       <p>This website brings happiness with fruits that are fresh, nutritious, and vibrant. 
+       Our offerings are natural and healthy, making your day brighter 
+       and adding sweetness to your life. Taste the finest fruits now!</p>
+       <a href="#shop" class="btn-about">Shop Now</a>
+       </div>
+       <img src="pineapple delights.jpg" alt="Our Team">
+       </div>
+
+      </div>
+      </div>
+    </section>
+    
+     <!-- Services Section -->
+   <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+    <div class="service-card">
+    <img src="delivery.jpg" alt="Delivery">
+    <h3>Fast Delivery</h3>
+    <p>Get fresh fruits delivered to your home in no time with our reliable delivery service.</p>
+    </div>
+
+    <div class="service-card">
+    <img src="organic.jpg" alt="Organic">
+    <h3>Organic Fruits</h3>
+    <p>We provide 100% organic fruits sourced directly from trusted local farms.</p>
+    </div>
+
+    <div class="service-card">
+    <img src="gifts.jpg" alt="Gift">
+    <h3>Fruit Gifts</h3>
+    <p>Send colorful fruit baskets as gifts for birthdays, anniversaries, or any special occasion.</p>
+    </div>
+    </div>
+    <!-- Left bubbles -->
+   <div class="fruit-bubble left1"></div>
+   <div class="fruit-bubble left2"></div>
+   <div class="fruit-bubble left3"></div>
+
+   <!-- Right bubbles -->
+   <div class="fruit-bubble right1"></div>
+   <div class="fruit-bubble right2"></div>
+   <div class="fruit-bubble right3"></div>
+
+  </section>
+
+
+    <!-- Gallery / Products Section -->
+    <section class="products" id="gallery">
+        <h2>Our Fruits</h2>
+        <div class="product-grid">
+        <div class="product-card">
+  <span class="offer-badge">Special Offer!</span>
+  <img src="kiwi.png" alt="Kiwi">
+  <h3>Kiwi</h3>
+  <p>$2.00 / pack</p>
+  <button class="btn" onclick="addToCart('Kiwi', 2.0)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img src="pome.png" alt="Pomegranate">
+  <h3>Pomegranate</h3>
+  <p>$2.00 / pack</p>
+  <button class="btn" onclick="addToCart('Pomegranate', 2.0)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img src="peeech.png" alt="Peach">
+  <h3>Peach</h3>
+  <p>$2.00 / pack</p>
+  <button class="btn" onclick="addToCart('Peach', 2.0)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img src="mango.png" alt="Mango">
+  <span class="offer-badge">Special Offer!</span>
+  <h3>Mango</h3>
+  <p>$2.00 / pack</p>
+  <button class="btn" onclick="addToCart('Mango', 2.0)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img src="APPLE.png" alt="Apple">
+  <h3>Apple</h3>
+  <p>$1.80 / pack</p>
+  <button class="btn" onclick="addToCart('Apple', 1.8)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img src="grapes.png" alt="Grapes">
+  <span class="offer-badge">Special Offer!</span>
+  <h3>Grapes</h3>
+  <p>$2.00 / pack</p>
+  <button class="btn" onclick="addToCart('Grapes', 2.0)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <span class="offer-badge">Special Offer!</span>
+  <img src="strawberry.png" alt="Strawberry">
+  <h3>Strawberry</h3>
+  <p>$3.50 / pack</p>
+  <button class="btn" onclick="addToCart('Strawberry', 3.5)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <img src="ora.png" alt="Orange">
+  <h3>Orange</h3>
+  <p>$2.50 / pack</p>
+  <button class="btn" onclick="addToCart('Orange', 2.5)">Add to Cart</button>
+</div>
+
+    </section>
+
+    <section class="contact" id="contact">
+  <h2>Get in Touch</h2>
+  <p class="contact-subtitle">We’d love to hear from you! Send us your message below.</p>
+  <div class="contact-card">
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" placeholder="Your Name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" placeholder="Your Email" required>
+
+      <label for="message">Your Message</label>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btnt" type="submit">
+      <i class="fa fa-paper-plane"></i> Send Message
+      </button>
+      </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Fruitopia. All Rights Reserved.</p>
+        <div class="socials">
+        <a href="#"><img src= "f.jpg"alt="Facebook"></a>
+        <a href="#"><img src="twitter.jpg" alt="Twitter"></a>
+        <a href="#"><img src="i.jpg" alt="Instagram"></a>
+        </div>
+    </footer>
+
+   <!-- Login / Sign-Up Modal -->
+<div id="authModal" class="modal">
+  <div class="modal-content">
+    <div id="loginError"></div>
+    <span class="close" onclick="closeAuthModal()">&times;</span>
+
+    <!-- LOGIN SECTION -->
+    <div id="loginSection">
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Email" required>
+      <input type="password" id="loginPassword" placeholder="Password" required>
+      <button onclick="login()">Login</button>
+      <p class="switch-auth" onclick="showSignUp()">Don't have an account?<strong>Sign Up</strong> </p>
+    </div>
+
+    <div class="error-msg" id="loginError">Invalid email or password!</div>
+
+    <!-- SIGNUP SECTION -->
+    <div id="signupSection" style="display:none;">
+      <h2>Sign Up</h2>
+      <input type="text" id="signupName" placeholder="Full Name" required>
+      <input type="email" id="signupEmail" placeholder="Email" required>
+      <input type="password" id="signupPassword" placeholder="Password" required>
+      <button onclick="signup()">Sign Up</button>
+      <p class="switch-auth" onclick="showLogin()">Already have an account?<strong>Login</strong> </p>
+      
+    </div>
+  </div>
+</div>
+
+  <!-- CART MODAL -->
+<div id="cartModal">
+  <div class="cart-content">
+    <h2>Your Cart</h2>
+    <div id="cart-item"></div>
+    <div class="cartTotal">Total: $<span id="cartTotal">0.00</span></div>
+    <div class="cart-buttons">
+      <button onclick="checkout()" class="checkout-btn">Checkout</button>
+      <button onclick="closeCart()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- CART BUBBLE -->
+<div id="cartBubble"></div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
